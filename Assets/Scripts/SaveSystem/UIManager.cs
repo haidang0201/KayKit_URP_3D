@@ -2,35 +2,30 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
-    public static UIManager Instance;
-
-    [Header("Tham chiếu")]
-    public BuildingManager buildingManager; // Kéo Object BuildingManager vào đây
+    public static UIManager Instance; // Singleton giúp Button dễ dàng gọi hàm
+    public BuildingManager buildingManager;
 
     void Awake()
     {
         if (Instance == null) Instance = this;
-        else Destroy(gameObject);
     }
 
-    // --- CÁC HÀM GÁN VÀO BUTTON UI ---
+    // Gán vào Button chọn công trình
+    public void UI_SelectBuilding(int index) => buildingManager.StartPlacement(index);
 
-    // Nút chọn công trình (truyền Index từ UI)
-    public void OnClickSelectBuilding(int index)
-    {
-        buildingManager.StartPlacementPreview(index);
-        Debug.Log("UI: Bắt đầu đặt công trình index " + index);
-    }
+    // Gán vào Button Save
+    public void UI_SaveGame() => buildingManager.ExecuteSave();
 
-    // Nút Save
-    public void OnClickSave()
-    {
-        buildingManager.SaveGame();
-    }
+    // Gán vào Button Load
+    public void UI_LoadGame() => buildingManager.ExecuteLoad();
+    // Gán vào Button Rotate
 
-    // Nút Load
-    public void OnClickLoad()
+    public void UI_RotateBuilding()
     {
-        buildingManager.LoadGame();
+        if (buildingManager != null)
+        {
+            buildingManager.RotatePending();
+            Debug.Log(" Đã nhấn nút Xoay.");
+        }
     }
 }

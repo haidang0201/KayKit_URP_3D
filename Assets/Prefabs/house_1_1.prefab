@@ -4114,6 +4114,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7774497303546886176}
+  - component: {fileID: 4298491824470240072}
   m_Layer: 3
   m_Name: house_1_1
   m_TagString: Building
@@ -4130,7 +4131,7 @@ Transform:
   m_GameObject: {fileID: 5038340712582477352}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.85, y: 4.81, z: -15.858}
+  m_LocalPosition: {x: 1.85, y: 4.81, z: -14.94}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4214,6 +4215,27 @@ Transform:
   - {fileID: 8478731608423674133}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4298491824470240072
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5038340712582477352}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 6.71, y: 6.720011, z: 5.6551514}
+  m_Center: {x: -0.463634, y: 2.8753064, z: 0.19913387}
 --- !u!1 &5103518784465497488
 GameObject:
   m_ObjectHideFlags: 0
